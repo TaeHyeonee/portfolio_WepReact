@@ -5,7 +5,7 @@
 성결대학교 미디어소프트웨어학과 3학년 윤태현의 자기소개 페이지입니다.
 React로 직접 만들었고, GitHub Pages로 배포했습니다.
 
-- **사이트:** https://taehyeonee.github.io/portfolio/
+- **사이트:** https://taehyeonee.github.io/portfolio_WepReact/
 - **연락:** dbsxogus040820@sungkyul.ac.kr
 
 ## 페이지 구성
